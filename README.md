@@ -139,3 +139,28 @@ This enables features like:
 “You are likely to overspend on Food this month”
 
 “Reduce Shopping by ₹500 to stay on track”
+
+Upcoming Features
+
+Full backend integration
+
+Plaid-like Account Aggregator onboarding
+
+ML-powered expense classification
+
+Smart alerts for upcoming overspend
+
+Goal tracking (e.g., saving for trips)
+
+More intuitive graph styles
+
+🤝 Contributions
+
+Contributions are welcome!
+Feel free to open an issue or submit a PR.
+
+🧑‍🎨 Credits
+
+Designed with v0.dev
+
+Developed & maintained by Aryaman Dubey
